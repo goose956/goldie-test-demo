@@ -1,0 +1,50 @@
+{
+  "data": {
+    "siteId": "9c5cada1-c804-48c5-82a0-0606994b4a12",
+    "name": "Goldie test",
+    "phone": "",
+    "address": "47 randolph crescent",
+    "headline": "Goldie Test — Trusted Plumbers Serving 47 Randolph Crescent & Beyond",
+    "aboutText": "At Goldie Test, we take plumbing seriously — because we know a leaking pipe or a broken boiler can't wait until tomorrow. We're a local plumbing team with the skills and know-how to handle everything from emergency callouts to full bathroom transformations. When you call Goldie Test, you get straight-talking advice, quality workmanship, and a job done right first time.",
+    "services": [
+      {
+        "name": "Emergency Callouts",
+        "blurb": "Plumbing emergencies don't keep office hours — Goldie Test is ready to respond fast when you need us most."
+      },
+      {
+        "name": "Boiler Repair & Installation",
+        "blurb": "Whether your boiler has broken down or it's time for an upgrade, Goldie Test handles repairs and full installations with care and expertise."
+      },
+      {
+        "name": "Bathroom Installation",
+        "blurb": "From a simple refresh to a full suite installation, Goldie Test will transform your bathroom into a space you'll love."
+      },
+      {
+        "name": "Leak Detection",
+        "blurb": "Hidden leaks can cause serious damage — Goldie Test tracks down the source quickly to protect your home and save you money."
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "contactEmail": null
+  },
+  "paletteId": "ocean-blue",
+  "templateId": "classic",
+  "images": {
+    "hero": "./images/hero.png",
+    "service1": "./images/service1.png",
+    "service2": "./images/service2.png",
+    "service3": "./images/service3.png",
+    "service4": "./images/service4.png",
+    "reviewer1": "./images/reviewer1.png",
+    "reviewer2": "./images/reviewer2.png",
+    "reviewer3": "./images/reviewer3.png",
+    "reviewer4": "./images/reviewer4.png",
+    "reviewer5": "./images/reviewer5.png"
+  },
+  "appsScriptUrl": null,
+  "siteType": "client",
+  "backendEnabled": true,
+  "supabaseUrl": "https://fcxtqpmpvgqvmsvjmllx.supabase.co",
+  "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZjeHRxcG1wdmdxdm1zdmptbGx4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU1NDcxMTcsImV4cCI6MjEwMTEyMzExN30.Oh5ml-IRot0lzA-j10oZBKp-FasxPMoRWaYgEuWl_mA"
+}
